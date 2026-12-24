@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <output id="password" aria-label="Senha gerada"></output>
+
+  <div class="length">
+    <label for="range">Tamanho</label>
+    <input id="range" type="range">
+    <input id="number" type="number" aria-label="Tamanho em número">
+  </div>
+
+  <div class="buttons">
+    <button id="generate" type="button">Gerar outra</button>
+    <button id="copy" type="button" class="primary">Copiar</button>
+  </div>
+
+  <script src="generator.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
